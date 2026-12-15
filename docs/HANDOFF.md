@@ -33,14 +33,11 @@ Defaults chosen during implementation, all open to change:
 
 _Updated October 26, 2026._
 
-- **More AIs (branch `claude/ai-providers`, November 23, 2026, not merged or released).** The Mac app can
-  write with ChatGPT, Gemini or Grok as well as Claude, one at a time (see CLAUDE.md, "AI providers"). The
-  branch includes Codex's `codex/ios-companion`, so merging it to `main` also brings the iPhone app and
-  Codex's Mac setup changes. Still to do before release: test with a real key for each new AI; measure the
-  "fastest / balanced / most careful" labels on the new models; have Gemini's terms and the site's Privacy
-  and Terms wording reviewed; decide whether the iPhone app gets the same choice. The site on this branch
-  (home page, `/privacy`, `/terms`, `/setup`) already describes the four AIs: deploy it with the app release,
-  not before, and set each page's "Last updated" date then.
+- **More AIs: released in Tidy 1.4 (November 23, 2026).** The Mac app writes with Claude, ChatGPT, Gemini
+  or Grok, one at a time (see CLAUDE.md, "AI providers"), and the site describes all four. Still open: test
+  Gemini and Grok with real keys, settle default models and speed labels, have the Privacy and Terms wording
+  reviewed, and decide whether the iPhone app gets the same choice. `docs/PROJECT-MEMORY.md` keeps the
+  current state, open items and working rules.
 
 - **Public** at https://github.com/tmass1/tidy. Landing page in `site/`, deployed to
   https://tidy-app.tommymassaro.com by a static-assets Cloudflare Worker (`wrangler.jsonc`), like

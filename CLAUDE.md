@@ -11,6 +11,7 @@ Owner: Tommy Massaro (product designer / design engineer). He designs desktop-fi
 about polish; treat UI details as product decisions, not afterthoughts.
 
 **Read `docs/HANDOFF.md` first.** It has current status, the first tasks, and known risks.
+`docs/PROJECT-MEMORY.md` has Tommy's working rules, decisions, the current state and open items.
 
 Codex and Claude work on this project in separate worktrees. Read `docs/agent-workflow.md` before making changes.
 
