@@ -48,6 +48,13 @@ live is left out; see `docs/production-deploy.md`.
 - Modes and history: `~/Library/Application Support/Tidy/`
 - API key: your login Keychain (service `com.tommymassaro.tidy`)
 
+## How this repo is worked on
+
+Tidy is built with AI coding agents (Claude Code and Codex) working alongside me. `CLAUDE.md`,
+`AGENTS.md` and the notes in `docs/` (`HANDOFF.md`, `PROJECT-MEMORY.md`, `agent-workflow.md` and the
+dated plans) are their working memory: decisions, current state and the rules they follow. They are
+kept in the repo on purpose, so every session starts from the same page.
+
 ## iPhone companion prototype
 
 The native SwiftUI app and text Share extension live in [iOS/](iOS/README.md). Open
