@@ -65,3 +65,9 @@ Open that app to try the revised Settings and setup. Its app menu offers Setting
 Recorded sample and Toggle appearance. Data is temporary and rewrites are recorded; no API requests
 or real Keychain access occur. The regular app’s sample remains a live API rewrite and is labeled accordingly.
 Run `swift test` for the shared and Mac regression suites. See `docs/mac/SETUP-AUDIT.md` for the audit.
+
+## License
+
+MIT (see `LICENSE`). The fonts keep their own licenses (`site/assets/fonts/OFL.txt`).
+`site/signature/` is Tommy's shared signature bar and isn't covered by the MIT License: its product
+names, icons and wordmark stay his, and Inter has its own license (`assets/INTER-LICENSE.txt` there).
